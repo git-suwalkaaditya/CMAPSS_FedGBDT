@@ -125,31 +125,7 @@ An engine that is not flagged by `C` gets RUL = 125. A flagged engine gets the v
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
-<!-- RESULTS -->
-### Results
 
-Official FD001 test set (100 engines), mean of six random assignments of engines to participants. Lower is better.
-
-| RMSE (cycles) | Year 3 | Year 4 | Year 5 | Year 6 |
-|---|---|---|---|---|
-| Local (each airline alone) | 29.8 | 24.7 | 22.7 | 22.6 |
-| OEM model (never replaced) | 23.0 | 23.0 | 23.0 | 23.0 |
-| Centralized (data pooled) | 23.3 | 20.7 | 20.2 | 20.2 |
-| **Federated** | 23.6 | 20.8 | 20.4 | **20.2** |
-| **Federated + DP, ε = 10 per year** | 25.5 | 22.5 | 21.6 | **21.6** |
-| Federated + DP, ε = 5 per year | 28.9 | 23.7 | 22.0 | 22.2 |
-| Federated + DP, ε = 1 per year | 58.7 | 42.6 | 36.8 | 37.2 |
-
-- Federated training matches centralized training.
-- It beats the OEM model from year 4, once enough airline failures have been pooled. In year 3 it does not.
-- Privacy at ε = 10 per year costs 1.4 cycles in year 6. ε = 1 is too strict for a fleet of 100 engines.
-
-<p align="center"><img src="figures/fig12_regimes.png" width="720" alt="RMSE of the local, OEM, centralized and federated models by year"></p>
-<p align="center"><sub>RMSE by year. Left (test A): airline engines still in service. Right (test B): official test set. Bars: one standard deviation over six runs.</sub></p>
-
-All tables are in [RESULTS.md](RESULTS.md), and the raw numbers are in [`results/`](results).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 <!-- BUILT WITH -->
