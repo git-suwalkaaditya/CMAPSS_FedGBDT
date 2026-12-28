@@ -399,7 +399,7 @@ For every assignment of engines (`run_once`) and every year:
 - [ ] Subsets FD002 to FD004 (several operating conditions and fault modes) and field data
 - [ ] Full evaluation of engine-level privacy
 - [ ] Real secure aggregation and a network layer (all participants now run in one process)
-- [ ] Choice of the labelling window from the OEM's own engines. It has a strong effect on the error: see Table 5 in [RESULTS.md](RESULTS.md)
+- [ ] Choice of the labelling window from the OEM's own engines. It has a strong effect on the error.
 - [ ] Defences against malicious participants
 
 See the [open issues](https://github.com/git-suwalkaaditya/federated-gbdt-rul/issues) for proposed features and known issues.
